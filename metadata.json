@@ -1,0 +1,6 @@
+{
+  "name": "Looproom",
+  "description": "Personal gapless music loop player with smooth fade-out curves, interactive waveform loop editing, local library storage, and pCloud syncing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
